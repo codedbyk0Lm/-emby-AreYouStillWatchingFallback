@@ -14,6 +14,11 @@ This lightweight Emby Server plugin automatically stops playback of all (or sele
 - Exclude users who are exempt from stopping their playback.
 
 
+## New Features in v1.0.0.2
+
+- Pause Timeout function.
+
+
 ## Installation
 
 Installing plugins is very user friendly and does not require any experience to execute.
