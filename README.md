@@ -22,7 +22,9 @@ This lightweight Emby Server plugin automatically stops playback of all (or sele
 ## Installation
 
 Installing plugins is very user friendly and does not require any experience to execute.
-As an example, if the Emby Server was installed on a Linux based machine, simply upload the DLL into /var/lib/emby/plugins/ and restart the server.
+If you are unfamiliar with Github, you can download the plugin by clicking on "Releases" on the right, and then clicking on the DLL file under Assets of the version with the highest number.
+
+Then, for example, if the Emby Server was installed on a Linux-based machine, simply upload the DLL into /var/lib/emby/plugins/ and restart the server.
 If you do not have any rights to upload in this folder, you can temporarily change ownership to yourself and back to Emby using the chown command.
 After this, you can find the plugin listed on the plugins tab in your Emby Server panel, under Advanced.
 
